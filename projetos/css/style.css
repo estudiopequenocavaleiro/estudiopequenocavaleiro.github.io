@@ -215,6 +215,10 @@ a {
 
 .highlight__category {
     display: inline-block;
+    max-width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
     font-size: 12px;
     font-weight: 600;
     text-transform: uppercase;
@@ -258,6 +262,9 @@ a {
     width: fit-content;
     margin-top: 8px;
     transition: all var(--vitrine-animation-duration) ease;
+    border: 0;
+    cursor: pointer;
+    font-family: inherit;
 }
 
 .highlight__button:hover {
@@ -287,6 +294,127 @@ a {
     transition: opacity var(--vitrine-animation-duration) ease,
                 transform var(--vitrine-animation-duration) ease;
 }
+
+.highlight__placeholder {
+    position: absolute;
+    inset: 22px;
+    display: grid;
+    place-items: center;
+    border: 2px dashed rgba(245, 245, 245, .32);
+    border-radius: 12px;
+    background: radial-gradient(circle at 70% 25%, rgba(255, 90, 36, .12), transparent 42%), #171717;
+    color: rgba(245, 245, 245, .5);
+    font-size: 14px;
+    letter-spacing: .1em;
+    text-transform: lowercase;
+}
+
+.highlight__placeholder[hidden],
+.highlight__image-trigger[hidden],
+.highlight__explore[hidden] { display: none; }
+
+.highlight__image-trigger {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    border: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.highlight__explore {
+    position: absolute;
+    z-index: 4;
+    top: 28px;
+    left: 30px;
+    right: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.highlight__back,
+.highlight__nav-button {
+    border: 1px solid rgba(245, 245, 245, .35);
+    background: rgba(17, 17, 17, .88);
+    color: var(--vitrine-text-light);
+    cursor: pointer;
+    font: inherit;
+}
+
+.highlight__back { padding: 9px 13px; border-radius: 7px; font-size: 12px; }
+.highlight__navigation { display: flex; align-items: center; gap: 10px; }
+.highlight__nav-button { width: 38px; height: 38px; border-radius: 50%; font-size: 17px; }
+.highlight__counter { min-width: 40px; font-size: 12px; text-align: center; color: var(--vitrine-text-light); }
+.highlight__back:hover, .highlight__nav-button:hover { border-color: var(--vitrine-primary); color: var(--vitrine-primary); }
+.highlight__back:focus-visible, .highlight__nav-button:focus-visible,
+.highlight__image-trigger:focus-visible, .highlight__button:focus-visible,
+.vitrine__card:focus-visible { outline: 2px solid var(--vitrine-primary); outline-offset: 3px; }
+
+.project-dialog {
+    position: fixed;
+    overflow: hidden;
+    width: min(940px, 94vw);
+    max-width: 94vw;
+    max-height: 90dvh;
+    margin: auto;
+    padding: 0;
+    border: 1px solid rgba(245, 245, 245, .2);
+    border-radius: 14px;
+    background: #1a1a1a;
+    color: var(--vitrine-text-light);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, .75);
+}
+
+.project-dialog::backdrop { background: rgba(0, 0, 0, .86); }
+.project-dialog__scroll { max-height: 90dvh; overflow-y: auto; }
+.project-dialog__close {
+    position: absolute;
+    z-index: 2;
+    top: 16px;
+    right: 16px;
+    width: 42px;
+    height: 42px;
+    border: 1px solid rgba(245, 245, 245, .35);
+    border-radius: 7px;
+    background: rgba(17, 17, 17, .95);
+    color: var(--vitrine-text-light);
+    font-size: 30px;
+    cursor: pointer;
+}
+.project-dialog__close:hover { color: var(--vitrine-primary); }
+.project-dialog__image {
+    display: block;
+    width: calc(100% - 44px);
+    height: clamp(180px, 25vw, 280px);
+    margin: 22px 22px 0;
+    border-radius: 9px;
+    background: #111;
+    object-fit: cover;
+}
+.project-dialog__body { padding: clamp(24px, 5vw, 52px); }
+.project-dialog__eyebrow { color: var(--vitrine-primary); font-size: 11px; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+.project-dialog__body h2 { margin: 12px 0 18px; font-family: 'Archivo Black', sans-serif; font-size: clamp(27px, 4vw, 43px); line-height: 1.15; }
+.project-dialog__lead { max-width: 690px; color: var(--vitrine-text-light); font-size: clamp(17px, 2vw, 21px); line-height: 1.5; }
+.project-dialog__text { max-width: 690px; margin-top: 28px; color: rgba(245, 245, 245, .76); font-size: 15px; line-height: 1.8; }
+.project-dialog__text p + p { margin-top: 18px; }
+.project-dialog__image--secondary { min-height: 180px; margin: 28px 0 0; }
+.project-dialog__contact { display: inline-block; margin-top: 30px; padding: 12px 16px; border-radius: 7px; background: var(--vitrine-primary); color: #111; font-size: 13px; font-weight: 700; }
+.project-dialog__contact[hidden] { display: none; }
+.project-dialog__related { margin-top: 44px; padding-top: 28px; border-top: 1px solid rgba(245, 245, 245, .18); }
+.project-dialog__related h3 { margin: 0 0 10px; font-family: 'Archivo Black', sans-serif; font-size: clamp(20px, 3vw, 28px); }
+.project-dialog__related > p { margin: 0 0 24px; color: var(--vitrine-text-muted); font-size: 14px; line-height: 1.6; }
+.project-dialog__related-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; }
+.project-dialog__related-card { min-width: 0; padding: 10px; border: 1px solid rgba(245, 245, 245, .16); border-radius: 10px; background: #202020; }
+.project-dialog__related-image { min-height: 130px; display: grid; place-items: center; border: 2px dashed rgba(245, 245, 245, .25); border-radius: 7px; color: rgba(245, 245, 245, .45); font-size: 14px; letter-spacing: .1em; }
+.project-dialog__related-card h4 { margin: 12px 4px 4px; font-size: 15px; font-weight: 600; }
+.project-dialog__related-grid--links { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.project-dialog__related-card--link { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 72px; padding: 16px 18px; color: inherit; text-decoration: none; transition: border-color .2s ease, transform .2s ease; }
+.project-dialog__related-card--link:hover { border-color: var(--vitrine-primary); transform: translateY(-3px); }
+.project-dialog__related-card--link:focus-visible { outline: 2px solid var(--vitrine-primary); outline-offset: 3px; }
+.project-dialog__related-card--link h4 { margin: 0; }
+.project-dialog__related-arrow { color: var(--vitrine-primary); font-size: 22px; line-height: 1; }
 
 /* ============================================
    CARDS DE NAVEGAÇÃO
@@ -327,6 +455,10 @@ a {
         border-color var(--vitrine-animation-duration) ease,
         box-shadow var(--vitrine-animation-duration) ease;
     background: var(--vitrine-card-bg);
+    padding: 0;
+    color: inherit;
+    font: inherit;
+    text-align: left;
 }
 
 .vitrine__card:hover {
@@ -378,9 +510,9 @@ a {
 }
 
 .card__title {
-    font-size: 13px;
-    font-weight: 600;
-    color: var(--vitrine-text-light);
+    font-size: 15px;
+    font-weight: 700;
+    color: var(--vitrine-primary);
     line-height: 1.35;
     display: -webkit-box;
     -webkit-line-clamp: 2;
@@ -766,9 +898,7 @@ a {
         padding: 28px;
     }
 
-    .highlight__description {
-        display: none;
-    }
+    .highlight__description { font-size: 14px; line-height: 1.5; }
 
     .highlight__title {
         font-size: 24px;
@@ -819,7 +949,7 @@ a {
     :root {
         --vitrine-card-width: 140px;
         --vitrine-card-height: 250px;
-        --vitrine-highlight-height: 280px;
+        --vitrine-highlight-height: 340px;
         --vitrine-card-gap: 10px;
         --vitrine-border-radius: 12px;
         --vitrine-card-border-radius: 10px;
@@ -837,6 +967,14 @@ a {
         padding: 20px;
     }
 
+    .highlight__explore { top: 12px; left: 12px; right: 12px; gap: 6px; }
+    .highlight__back { padding: 7px 8px; font-size: 10px; }
+    .highlight__navigation { gap: 4px; }
+    .highlight__nav-button { width: 30px; height: 30px; }
+    .highlight__counter { min-width: 30px; font-size: 10px; }
+    .highlight__placeholder { inset: 10px; }
+    .project-dialog__image { margin: 12px 12px 0; }
+
     .highlight__category {
         font-size: 10px;
         padding: 4px 10px;
@@ -846,9 +984,7 @@ a {
         font-size: 20px;
     }
 
-    .highlight__description {
-        display: none;
-    }
+    .highlight__description { font-size: 14px; line-height: 1.45; }
 
     .highlight__button {
         font-size: 12px;

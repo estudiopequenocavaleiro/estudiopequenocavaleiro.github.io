@@ -13,3 +13,8 @@ Desktop.ini
 
 # Fontes de vídeo: o site usa as versões .mp4 otimizadas
 aprender/images/Alunos/Videos/*.mkv
+
+# Fontes originais de fotos e vídeos; o site usa as versões otimizadas ao lado
+aprender/images/Eventos/originais/
+aprender/images/Eventos/videos/originais/
+aprender/images/Alunos/Videos/originais/

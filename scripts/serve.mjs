@@ -27,6 +27,24 @@ http.createServer((request, response) => {
         return;
     }
     if (fs.existsSync(file) && fs.statSync(file).isDirectory()) file = path.join(file, 'index.html');
+    if (path.extname(file).toLowerCase() === '.mp4' && fs.existsSync(file)) {
+        const size = fs.statSync(file).size;
+        const range = /^bytes=(\d+)-(\d*)$/.exec(request.headers.range || '');
+        const start = range ? Number(range[1]) : 0;
+        const end = range && range[2] ? Math.min(Number(range[2]), size - 1) : size - 1;
+        if (start >= size || end < start) {
+            response.writeHead(416, { 'Content-Range': `bytes */${size}` }).end();
+            return;
+        }
+        response.writeHead(range ? 206 : 200, {
+            'Content-Type': 'video/mp4',
+            'Accept-Ranges': 'bytes',
+            'Content-Length': end - start + 1,
+            ...(range ? { 'Content-Range': `bytes ${start}-${end}/${size}` } : {})
+        });
+        fs.createReadStream(file, { start, end }).pipe(response);
+        return;
+    }
     fs.readFile(file, (error, content) => {
         if (error) {
             response.writeHead(404).end('Not found');

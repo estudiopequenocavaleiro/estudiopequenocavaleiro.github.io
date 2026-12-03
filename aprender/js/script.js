@@ -29,15 +29,20 @@
         { title: 'VARINHA HP',       category: 'ALUNO · SÉRGIO KETES',        image: 'images/Alunos/Varinha_HP_Sergio_Ketes.png', portfolio: 'https://www.instagram.com/sgk3d/' },
         { title: 'AFROFUTURISTA',    category: 'ALUNO · WELISON SANTOS',      image: 'images/Alunos/Mulher_Afrofuturista_Welison_Santos.png', portfolio: 'https://www.instagram.com/anima.studiodesign/' },
         { title: 'DE OLHO NA NATUREZA', category: 'ALUNO · LEANDRO JHEISON', video: 'images/Alunos/Videos/De_Olho_Na_Natureza_Leandro_Jheison.mp4', portfolio: 'https://www.instagram.com/23jheison/' },
-        { title: 'AULAS E EVENTOS',  category: 'ESTÚDIO PEQUENO CAVALEIRO',  image: 'images/Eventos/1783432056153.jpg',                              url: '#' },
-        { title: 'AULAS E EVENTOS',  category: 'ESTÚDIO PEQUENO CAVALEIRO',  image: 'images/Eventos/1785351310893.jpg',                              url: '#' },
-        { title: 'AULAS E EVENTOS',  category: 'ESTÚDIO PEQUENO CAVALEIRO',  image: 'images/Eventos/IMG_20240406_155919 (1).jpg',                    url: '#' },
-        { title: 'AULAS E EVENTOS',  category: 'ESTÚDIO PEQUENO CAVALEIRO',  image: 'images/Eventos/1761334285832 (1).jpg',                         url: '#' },
-        { title: 'AULAS E EVENTOS',  category: 'ESTÚDIO PEQUENO CAVALEIRO',  image: 'images/Eventos/1761350857276 (1).jpg',                         url: '#' },
-        { title: 'AULAS E EVENTOS',  category: 'ESTÚDIO PEQUENO CAVALEIRO',  image: 'images/Eventos/1781571569648.jpg',                              url: '#' },
-        { title: 'APRESENTAÇÃO PUC GAME SHOW', category: 'ESTÚDIO PEQUENO CAVALEIRO', image: 'images/Eventos/Explicando2.png', url: '#' },
-        { title: 'AULAS E EVENTOS',  category: 'ESTÚDIO PEQUENO CAVALEIRO',  image: 'images/Eventos/1785351311002.jpg',                              url: '#' },
-        { title: 'FOTO DE GRUPO',    category: 'ESTÚDIO PEQUENO CAVALEIRO',  image: 'images/Eventos/Foto de grupo com sorriso acolhedor.png',        url: '#' }
+        { title: 'MECHA', category: 'ALUNO · DANIEL GALEGO', video: 'images/Alunos/Videos/Mecha_Daniel_Galego.mp4', portrait: true, portfolio: 'https://www.instagram.com/dias.blend/' },
+        { title: 'O DUELO DAS MÁSCARAS', category: 'ALUNO · HILDER LOPES', video: 'images/Alunos/Videos/O_Duelo_Das_Mascaras_Hilder_Lopes.mp4', portfolio: 'https://www.instagram.com/hildio_o/' },
+        { title: 'O PARQUE ASSOMBRADO', category: 'ALUNO · FÁBIO GUGEL', video: 'images/Alunos/Videos/O_Parque_Assombrado_Fabio_Gugel.mp4', portfolio: 'https://www.instagram.com/fabio.gugel/' },
+        { title: 'EVENTO 2025', category: 'AULAS E EVENTOS', image: 'images/Eventos/Evento_2025.jpg' },
+        { title: 'EVENTO 2026', category: 'AULAS E EVENTOS', image: 'images/Eventos/Evento_2026_1.jpg' },
+        { title: 'EVENTO 2026', category: 'AULAS E EVENTOS', image: 'images/Eventos/Evento_2026_3.jpg' },
+        { title: 'TURMA 2023', category: 'AULAS E TREINAMENTOS', image: 'images/Eventos/Turma_2023.jpg' },
+        { title: 'TURMA 2024', category: 'AULAS E TREINAMENTOS', image: 'images/Eventos/Turma_2024.jpg' },
+        { title: 'TURMA 2024', category: 'AULAS E TREINAMENTOS', image: 'images/Eventos/Turma_2024_02.jpg' },
+        { title: 'TURMA 2025', category: 'AULAS E TREINAMENTOS', image: 'images/Eventos/Turma_2025_01.jpg' },
+        { title: 'TURMA 2025', category: 'AULAS E TREINAMENTOS', image: 'images/Eventos/Turma_2025_02.jpg' },
+        { title: 'TURMA 2026', category: 'AULAS E TREINAMENTOS', image: 'images/Eventos/Turma_2026_01.jpg' },
+        { title: 'TURMA 2026', category: 'AULAS E TREINAMENTOS', image: 'images/Eventos/Turma_2026_02.jpg' },
+        { title: 'MAKER FAIRE 2026', category: 'EVENTO · ESTÚDIO PEQUENO CAVALEIRO', video: 'images/Eventos/videos/Evento_2026_MakerFaire.mp4', portrait: true, narrow: true }
     ];
 
     /* ---------- 2. FUNÇÃO: cria bloco com 1 mídia (100% altura) ---------- */
@@ -69,7 +74,7 @@
     function buildSingleBlock(p, projectIndex, landscape = false) {
         const block = document.createElement('button');
         block.type = 'button';
-        block.className = landscape ? 'm-block m-block--single m-block--wide-photo' : 'm-block m-block--single';
+        block.className = `m-block m-block--single${landscape ? ' m-block--wide-photo' : ''}${p.portrait ? ' m-block--portrait-video' : ''}${p.narrow ? ' m-block--narrow-video' : ''}`;
         block.dataset.projectIndex = projectIndex;
         block.setAttribute('aria-label', `Ampliar ${p.video ? 'vídeo' : 'imagem'}: ${p.title} — ${p.category}`);
         block.innerHTML = `
@@ -133,8 +138,10 @@
         const studentImages = shuffled(projects.map((project, index) =>
             project.image?.startsWith('images/Alunos/') ? index : -1).filter(index => index !== -1));
         const studentVideos = shuffled(projects.map((project, index) =>
-            project.video ? index : -1).filter(index => index !== -1));
-        const pairedCount = Math.min(events.length, studentImages.length);
+            project.video?.startsWith('images/Alunos/') && !project.portrait ? index : -1).filter(index => index !== -1));
+        const portraitVideos = shuffled(projects.map((project, index) =>
+            project.video && project.portrait ? index : -1).filter(index => index !== -1));
+        const pairedCount = Math.min(events.length, Math.ceil(studentImages.length * 0.6));
         const photoBlocks = events.slice(0, pairedCount).map((event, index) =>
             Math.random() < 0.5
                 ? ['landscape', event, studentImages[index]]
@@ -146,6 +153,8 @@
             otherBlocks.push(['double', remainingWorks.pop(), remainingWorks.pop()]);
         }
         if (remainingWorks.length) otherBlocks.push(['single', remainingWorks.pop()]);
+        otherBlocks.push(...portraitVideos.map(index => ['single', index]));
+        const shuffledOtherBlocks = shuffled(otherBlocks);
         const photos = shuffled(photoBlocks);
         if (featureProjectIndex !== null) {
             const featuredPosition = photos.findIndex(block => block.includes(featureProjectIndex));
@@ -154,9 +163,9 @@
         const layout = [];
         photos.forEach((photo, index) => {
             layout.push(photo);
-            if (index % 2 === 1 && otherBlocks.length) layout.push(otherBlocks.shift());
+            if (index % 2 === 1 && shuffledOtherBlocks.length) layout.push(shuffledOtherBlocks.shift());
         });
-        layout.push(...otherBlocks);
+        layout.push(...shuffledOtherBlocks);
 
         layout.forEach(([type, first, second], index) => {
             sequence.appendChild(type === 'single' || type === 'wide-photo'
@@ -173,7 +182,7 @@
 
     // A próxima volta já está pronta à direita. Ao sair da tela, a volta
     // anterior é removida e uma nova ordem é montada no fim da trilha.
-    track.appendChild(buildSequence(projects.findIndex(project => project.image === 'images/Eventos/Explicando2.png')));
+    track.appendChild(buildSequence());
     track.appendChild(buildSequence());
 
     /* ---------- 6. VISUALIZAÇÃO AMPLIADA ---------- */

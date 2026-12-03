@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Vitrine interativa de projetos — apresentação elegante de portfólio com navegação por cards.">
-    <title>Vitrine de Projetos</title>
+    <title>Projetos | Estúdio Pequeno Cavaleiro</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -43,7 +43,7 @@
         <a href="../aprender/index.html">APRENDER</a>
         <a href="../conteudo/index.html">CONTEÚDO</a>
         <a href="../recursos/index.html">RECURSOS</a>
-        <a href="#sobre">SOBRE</a>
+        <a href="../sobre/index.html">SOBRE</a>
     </nav>
     <div class="nav__actions">
         <span class="nav__icon" aria-hidden="true">⌕</span>
@@ -55,7 +55,7 @@
                 <a href="../aprender/index.html">APRENDER</a>
                 <a href="../conteudo/index.html">CONTEÚDO</a>
                 <a href="../recursos/index.html">RECURSOS</a>
-                <a href="#sobre">SOBRE</a>
+                <a href="../sobre/index.html">SOBRE</a>
             </nav>
         </details>
     </div>
@@ -102,16 +102,25 @@
                         <span class="highlight__category" id="category">Categoria</span>
                         <h2 class="highlight__title" id="title">Título do Projeto</h2>
                         <p class="highlight__description" id="description">Descrição do projeto aparece aqui.</p>
-                        <a href="#" class="highlight__button" id="link">
+                        <button type="button" class="highlight__button" id="link">
                             Ver mais
                             <svg class="highlight__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
                                 <line x1="5" y1="12" x2="19" y2="12"></line>
                                 <polyline points="12 5 19 12 12 19"></polyline>
                             </svg>
-                        </a>
+                        </button>
                     </div>
                     <div class="highlight__image-container">
                         <img src="" alt="" class="highlight__image" id="image">
+                        <button class="highlight__image-trigger" id="highlight-image-trigger" type="button" aria-label="Abrir detalhes" hidden></button>
+                    </div>
+                    <div class="highlight__explore" id="highlight-explore" hidden>
+                        <button class="highlight__back" id="highlight-back" type="button">← Voltar ao tema</button>
+                        <div class="highlight__navigation" aria-label="Navegar pelos trabalhos">
+                            <button class="highlight__nav-button" id="highlight-prev" type="button" aria-label="Trabalho anterior">←</button>
+                            <span class="highlight__counter" id="highlight-counter" aria-live="polite"></span>
+                            <button class="highlight__nav-button" id="highlight-next" type="button" aria-label="Próximo trabalho">→</button>
+                        </div>
                     </div>
                 </div>
 
@@ -124,6 +133,25 @@
             </div>
 
         </section>
+
+        <dialog class="project-dialog" id="project-dialog" aria-labelledby="project-dialog-title">
+            <button class="project-dialog__close" id="project-dialog-close" type="button" aria-label="Fechar detalhes">×</button>
+            <div class="project-dialog__scroll">
+                <img class="project-dialog__image" id="project-dialog-image" src="" alt="">
+                <div class="project-dialog__body">
+                    <span class="project-dialog__eyebrow" id="project-dialog-eyebrow"></span>
+                    <h2 id="project-dialog-title"></h2>
+                    <p class="project-dialog__lead" id="project-dialog-lead"></p>
+                    <div class="project-dialog__text" id="project-dialog-text"></div>
+                    <a class="project-dialog__contact" id="project-dialog-contact" href="mailto:estudiopequenocavaleiro@gmail.com">Conversar sobre um projeto ↗</a>
+                    <section class="project-dialog__related" aria-labelledby="project-dialog-related-title">
+                        <h3 id="project-dialog-related-title">Projetos relacionados</h3>
+                        <p>Uma seleção para conhecer aplicações deste serviço. Os projetos detalhados serão adicionados aos poucos.</p>
+                        <div class="project-dialog__related-grid" id="project-dialog-related-grid"></div>
+                    </section>
+                </div>
+            </div>
+        </dialog>
 
         <!-- ============================================
              EM DESENVOLVIMENTO — WIP + CTA "Tem uma ideia?"
@@ -238,6 +266,7 @@
          FOOTER
          ============================================ -->
     <!-- Scripts -->
+    <script src="js/data.js"></script>
     <script src="js/main.js"></script>
 <!-- ===== FOOTER ===== -->
     <footer class="footer" id="sobre">

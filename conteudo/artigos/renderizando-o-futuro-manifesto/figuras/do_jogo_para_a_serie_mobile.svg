@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 560" role="img" aria-labelledby="title desc">
+  <title id="title">Do jogo à série animada</title>
+  <desc id="desc">O jogo oferece exploração e ação em tempo real; a série dirige câmera, ritmo e detalhes por plano. Mundo, regras e linguagem visual podem atravessar os formatos.</desc>
+  <rect width="360" height="560" rx="16" fill="#151719"/>
+  <text x="24" y="42" fill="#ff8a4c" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">UMA HISTÓRIA</text>
+  <text x="24" y="62" fill="#ff8a4c" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="1.4">DUAS EXPERIÊNCIAS</text>
+  <path d="M24 81H336" stroke="#404244"/>
+  <rect x="24" y="105" width="312" height="137" rx="10" fill="#202326" stroke="#44494c"/>
+  <text x="43" y="138" fill="#ff8a4c" font-family="Arial,sans-serif" font-size="15" font-weight="700">NO JOGO</text>
+  <text x="43" y="172" fill="#f3f1ee" font-family="Arial,sans-serif" font-size="23" font-weight="700">O jogador explora</text>
+  <text x="43" y="202" fill="#c5c9ca" font-family="Arial,sans-serif" font-size="15">escolha · descoberta · tempo real</text>
+  <path d="M180 258v37m-13-13 13 13 13-13" fill="none" stroke="#ff8a4c" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="24" y="314" width="312" height="137" rx="10" fill="#202326" stroke="#44494c"/>
+  <text x="43" y="347" fill="#ff8a4c" font-family="Arial,sans-serif" font-size="15" font-weight="700">NA SÉRIE ANIMADA</text>
+  <text x="43" y="381" fill="#f3f1ee" font-family="Arial,sans-serif" font-size="23" font-weight="700">A direção conduz</text>
+  <text x="43" y="411" fill="#c5c9ca" font-family="Arial,sans-serif" font-size="15">câmera · ritmo · detalhe por plano</text>
+  <path d="M24 478H336" stroke="#ff8a4c" stroke-opacity=".55"/>
+  <text x="180" y="510" fill="#f3f1ee" font-family="Arial,sans-serif" font-size="15" text-anchor="middle">Mundo, regras e linguagem</text>
+  <text x="180" y="531" fill="#f3f1ee" font-family="Arial,sans-serif" font-size="15" text-anchor="middle">podem continuar</text>
+</svg>

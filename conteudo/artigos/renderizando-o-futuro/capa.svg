@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-labelledby="title desc">
+  <title id="title">Renderizando o Futuro</title>
+  <desc id="desc">Capa abstrata com círculos concêntricos alaranjados sobre fundo escuro.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1">
+      <stop stop-color="#15191c"/>
+      <stop offset="1" stop-color="#090b0d"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ff8a42" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#ff8a42" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" fill="none" stroke="#ffffff" stroke-opacity=".055"/>
+    </pattern>
+  </defs>
+  <rect width="1280" height="800" fill="url(#bg)"/>
+  <rect width="1280" height="800" fill="url(#grid)"/>
+  <circle cx="970" cy="385" r="445" fill="url(#glow)"/>
+  <g fill="none" stroke="#f58a4d" stroke-width="3" opacity=".82">
+    <circle cx="965" cy="388" r="126"/>
+    <circle cx="965" cy="388" r="201" opacity=".66"/>
+    <circle cx="965" cy="388" r="284" opacity=".4"/>
+    <circle cx="965" cy="388" r="372" opacity=".23"/>
+  </g>
+  <path d="M965 388 1152 40M965 388l286 253M965 388l-174 367" stroke="#f58a4d" stroke-opacity=".25" stroke-width="2"/>
+  <circle cx="965" cy="388" r="12" fill="#f58a4d"/>
+  <text x="82" y="145" fill="#f58a4d" font-family="Arial,sans-serif" font-size="29" font-weight="700" letter-spacing="5">ENSAIO DE PESQUISA</text>
+  <text x="78" y="420" fill="#f8f4ef" font-family="Arial,sans-serif" font-size="100" font-weight="900" letter-spacing="-5">Renderizando</text>
+  <text x="78" y="530" fill="#f8f4ef" font-family="Arial,sans-serif" font-size="100" font-weight="900" letter-spacing="-5">o Futuro</text>
+  <text x="82" y="650" fill="#c3c3c0" font-family="Arial,sans-serif" font-size="27" letter-spacing="1">Animação, mundos digitais e criação</text>
+  <path d="M82 696h292" stroke="#f58a4d" stroke-width="6"/>
+</svg>

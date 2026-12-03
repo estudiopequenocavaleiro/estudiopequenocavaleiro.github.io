@@ -394,6 +394,11 @@ button.m-tile {
     width: auto;
     aspect-ratio: 4 / 3;
 }
+.m-block--single.m-block--portrait-video {
+    width: auto;
+    aspect-ratio: 3 / 4;
+}
+.m-block--single.m-block--narrow-video { aspect-ratio: 9 / 16; }
 .m-block--single img,
 .m-block--single video { width: 100%; height: 100%; object-fit: cover; }
 

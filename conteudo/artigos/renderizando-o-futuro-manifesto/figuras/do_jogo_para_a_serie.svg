@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 350" role="img" aria-labelledby="title desc">
+  <title id="title">Do jogo à série animada</title>
+  <desc id="desc">O jogo oferece exploração e ação em tempo real; a série dirige câmera, ritmo e detalhes por plano. Mundo, regras e linguagem visual podem atravessar os formatos.</desc>
+  <rect width="900" height="350" rx="18" fill="#151719"/>
+  <path d="M0 72H900" stroke="#404244"/>
+  <text x="34" y="46" fill="#ff8a4c" font-family="Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="3">UMA HISTÓRIA, DUAS EXPERIÊNCIAS</text>
+  <rect x="34" y="98" width="365" height="162" rx="12" fill="#202326" stroke="#44494c"/>
+  <rect x="501" y="98" width="365" height="162" rx="12" fill="#202326" stroke="#44494c"/>
+  <text x="60" y="137" fill="#ff8a4c" font-family="Arial,sans-serif" font-size="18" font-weight="700">NO JOGO</text>
+  <text x="60" y="178" fill="#f3f1ee" font-family="Arial,sans-serif" font-size="25" font-weight="700">O jogador explora</text>
+  <text x="60" y="211" fill="#c5c9ca" font-family="Arial,sans-serif" font-size="17">escolha · descoberta · tempo real</text>
+  <text x="527" y="137" fill="#ff8a4c" font-family="Arial,sans-serif" font-size="18" font-weight="700">NA SÉRIE ANIMADA</text>
+  <text x="527" y="178" fill="#f3f1ee" font-family="Arial,sans-serif" font-size="25" font-weight="700">A direção conduz</text>
+  <text x="527" y="211" fill="#c5c9ca" font-family="Arial,sans-serif" font-size="17">câmera · ritmo · detalhe por plano</text>
+  <path d="M421 179h53m-16-16 16 16-16 16" fill="none" stroke="#ff8a4c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M34 293H866" stroke="#ff8a4c" stroke-opacity=".55"/>
+  <text x="450" y="326" fill="#f3f1ee" font-family="Arial,sans-serif" font-size="18" text-anchor="middle">Mundo, regras e linguagem podem continuar</text>
+</svg>
