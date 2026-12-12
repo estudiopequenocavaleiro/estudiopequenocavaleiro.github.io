@@ -233,6 +233,8 @@ body::before {
     z-index: 3;
     box-shadow: 0 12px 40px rgba(0, 0, 0, 0.4);
 }
+.work__img--jornada-detail { object-position: center 88%; }
+.work__img--jornada-secondary { object-position: 32% center; }
 
 /* ----- ESPELHAMENTO (classe aplicada por JS no painel) -----
    Quando .is-mirrored, secondary e tertiary trocam de lado:
@@ -290,6 +292,79 @@ body::before {
     max-width: 420px;
     margin: 0 0 32px;
 }
+
+.work__details {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    min-height: 44px;
+    padding: 9px 15px;
+    border: 1px solid rgba(245, 245, 245, .3);
+    border-radius: 8px;
+    background: transparent;
+    color: var(--text);
+    font: 600 12px var(--font-body);
+    letter-spacing: .04em;
+    cursor: pointer;
+    transition: border-color .2s ease, color .2s ease, background .2s ease;
+}
+.work__details svg { width: 20px; height: 20px; color: var(--accent); }
+.work__details:hover { border-color: var(--accent); background: rgba(255, 90, 36, .08); }
+.work__details:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+html:has(.course-dialog[open]) { overflow: hidden; }
+.course-dialog {
+    position: fixed;
+    overflow: hidden;
+    width: min(900px, calc(100vw - 32px));
+    max-width: none;
+    max-height: 88dvh;
+    margin: auto;
+    padding: 0;
+    border: 1px solid rgba(245, 245, 245, .2);
+    border-radius: 14px;
+    background: var(--surface);
+    color: var(--text);
+    box-shadow: 0 24px 80px rgba(0, 0, 0, .75);
+}
+.course-dialog::backdrop { background: rgba(0, 0, 0, .84); }
+.course-dialog__scroll { max-height: 88dvh; overflow-y: auto; padding: clamp(28px, 5vw, 52px); }
+.course-dialog__close {
+    position: absolute;
+    z-index: 2;
+    top: 16px;
+    right: 16px;
+    width: 42px;
+    height: 42px;
+    border: 1px solid rgba(245, 245, 245, .35);
+    border-radius: 8px;
+    background: #111;
+    color: var(--text);
+    font: 28px/1 var(--font-body);
+    cursor: pointer;
+}
+.course-dialog__close:hover { color: var(--accent); border-color: var(--accent); }
+.course-dialog__close:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.course-dialog__eyebrow { color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: .16em; }
+.course-dialog h2 { max-width: 740px; margin: 12px 48px 12px 0; font: 400 clamp(27px, 4vw, 42px)/1.14 var(--font-display); text-transform: uppercase; }
+.course-dialog__meta { margin: 0 0 26px; color: var(--text-muted); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
+.course-dialog__lead { max-width: 690px; margin: 0; font-size: clamp(17px, 2vw, 20px); line-height: 1.55; }
+.course-dialog__story-outro[hidden] { display: none; }
+.course-dialog__story-outro { max-width: 720px; margin: 0; color: rgba(245, 245, 245, .82); font-size: 15px; line-height: 1.75; }
+.course-dialog__story-outro { margin-top: 28px; }
+.course-dialog__body { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 65px); margin-top: 38px; padding-top: 30px; border-top: 1px solid rgba(245, 245, 245, .18); }
+.course-dialog h3 { margin: 0 0 14px; font: 400 clamp(19px, 2.5vw, 24px)/1.2 var(--font-display); }
+.course-dialog__body p, .course-dialog__tools p { margin: 0; color: rgba(245, 245, 245, .72); font-size: 15px; line-height: 1.75; }
+.course-dialog__topics { list-style: none; margin: 0; padding: 0; }
+.course-dialog__topics li { position: relative; padding: 0 0 12px 20px; color: rgba(245, 245, 245, .82); font-size: 15px; line-height: 1.55; }
+.course-dialog__topics li::before { content: ''; position: absolute; top: .67em; left: 0; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+.course-dialog__tools { margin-top: 34px; padding-top: 28px; border-top: 1px solid rgba(245, 245, 245, .18); }
+.course-dialog__tool-list { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; margin: 18px 0 0; padding: 0; }
+.course-dialog__tool-list:empty { display: none; }
+.course-dialog__tool-list li { display: inline-flex; align-items: center; gap: 10px; min-height: 45px; padding: 5px 13px 5px 6px; border: 1px solid rgba(245, 245, 245, .2); border-radius: 8px; font-size: 13px; font-weight: 600; }
+.course-dialog__tool-icon { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 6px; background: rgba(255, 90, 36, .13); color: var(--accent); }
+.course-dialog__tool-icon svg { width: 22px; height: 22px; }
+.course-dialog__note { margin: 34px 0 0; padding-left: 15px; border-left: 2px solid var(--accent); color: var(--text-muted); font-size: 13px; line-height: 1.6; }
 
 /* Lista de tópicos do curso (ex.: módulos, tópicos) */
 .work__list {
@@ -657,6 +732,12 @@ button.m-tile {
     .work--image-right .work__content { order: 2; }
 
     .work__title { font-size: 24px; }
+
+    .course-dialog { max-height: 92dvh; }
+    .course-dialog__scroll { max-height: 92dvh; padding: 28px 22px 30px; }
+    .course-dialog__close { top: 10px; right: 10px; width: 36px; height: 36px; }
+    .course-dialog__body { grid-template-columns: 1fr; gap: 24px; margin-top: 28px; padding-top: 24px; }
+    .course-dialog__tools { margin-top: 26px; padding-top: 24px; }
 
     .marquee { margin: 180px -24px 0; --marquee-height: 60vh; }
     .m-block--single { width: 260px; }

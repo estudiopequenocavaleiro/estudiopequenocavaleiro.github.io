@@ -81,6 +81,8 @@ Em *Love, Death + Robots*, dá para sair da violência coreografada de *Jibaro* 
 
 Se você gosta de audiovisual e ainda não viu essas séries, **não perca mais tempo: corra atrás**. Assista também com olhos de criador. Em que minuto o curta te fisgou? O que a cor, a textura, a montagem ou a atuação fizeram para que você acreditasse naquele mundo tão depressa?
 
+**Na tela — séries e antologias:** assista aos trailers de [*Arcane*](https://www.youtube.com/watch?v=3MB3OK3Xnvs), [*Love, Death + Robots: Volume 4*](https://www.youtube.com/watch?v=-15EJ7JsL5o) e [*Nível Secreto*](https://www.youtube.com/watch?v=kltqCAMhNDE). São três convites diferentes para observar como cor, textura, montagem e atuação podem apresentar um mundo em poucos segundos. O trailer é só uma porta; as obras completas revelam muito mais.
+
 **Para experimentar:** pegue uma cena simples — alguém entra numa sala e percebe que não está sozinho. Desenhe três versões: suspense, comédia e encantamento. Mude apenas cor, silhueta, textura e ritmo. Se os três desenhos contam coisas diferentes, a direção de arte já está escrevendo junto com o roteiro.
 
 # 5 O jogo já abriu a porta. Por que a série volta para o set?
@@ -100,6 +102,10 @@ E há uma trava técnica interessante para soltar. Um jogo precisa responder aos
 Os mundos digitais podem oferecer uma base concreta para essa passagem. Cenários, conceitos, modelos, animações e ferramentas de um jogo podem inspirar ou, quando direitos e pipeline permitem, ser adaptados e reutilizados numa produção audiovisual. Às vezes o arquivo precisa ser reconstruído para outra escala ou outro estilo; a pesquisa visual e o conhecimento daquele mundo ainda ajudam. A Epic apresenta o reuso de assets entre fases de produção como possibilidade técnica, e a equipe de *The Wingfeather Saga* relata ganhos de continuidade ao manter ambientes, ciclos de animação e trabalho de performance entre temporadas. Isso demonstra uma oportunidade de **planejamento**, não que os arquivos de *Hogwarts Legacy* já estejam prontos para a série da HBO. [Epic Games, filme e TV](https://www.unrealengine.com/uses/film-television?lang=en-US); [Epic Games, caso *The Wingfeather Saga*](https://www.unrealengine.com/spotlights/shining-isle-productions-goes-all-in-on-unreal-engine-for-the-wingfeather-saga).
 
 Eis o ponto que eu queria investigar: se um jogo já nos deixou sentir a dimensão e as regras de um mundo, **por que uma adaptação audiovisual teria de voltar a uma imagem mais estreita?** Eu gostaria de ver uma série que aprendesse com aquilo que o jogo fez o público amar, abrisse a trava do tempo real e usasse a liberdade do cinema para revelar o que ainda não conseguimos jogar.
+
+**Na tela — mundos de jogos além do gameplay:** o trailer de [*Operation Nightfall*, curta animado de *Valorant*](https://www.youtube.com/watch?v=ndjQ7H1lAgI), e uma [cinemática de *Naruto Mobile*](https://www.youtube.com/watch?v=NQzh9YZjEws) são bons pontos de partida. Que parte da identidade de cada jogo continua reconhecível quando a câmera passa a conduzir a cena?
+
+**Na tela — histórias em poucos minutos:** compare as cinemáticas de [*The Witcher 3: Wild Hunt*](https://www.youtube.com/watch?v=1-l29HlKkXU), [*Diablo IV*](https://www.youtube.com/watch?v=IFGwFIwap9A), [*Beyond Good and Evil 2*](https://www.youtube.com/watch?v=9UpuHsTvNHc) e [*World of Warcraft: Midnight*](https://www.youtube.com/watch?v=SiIjThwKLaE). Repare em como apresentam conflito, escala e emoção antes de entregar o controle ao jogador. Essas peças não mostram como o jogo inteiro funciona; mostram o potencial de sua linguagem audiovisual.
 
 **Para experimentar:** escolha um lugar de um jogo que ficou na sua memória. Anote o que sentiu ao explorá-lo, o que dependia de suas escolhas e o que o próprio cenário contou sem diálogo. Imagine agora uma cena animada de um minuto nesse lugar: qual descoberta você preservaria e qual nova imagem só a direção de uma série poderia criar?
 
@@ -161,6 +167,8 @@ Uma pequena equipe ganha liberdade quando reduz o tamanho da pergunta. Em vez de
 
 Olhe o que artistas independentes já colocam na internet: fanarts, animatics, reinterpretações e cenas curtas que fazem alguém parar a rolagem para perguntar “quem criou isso?”. Uma fanart pode ser estudo de personagem; um *fan short* de trinta segundos pode mostrar atuação, direção de arte e um mundo inteiro sugerido fora do quadro. Esse tipo de projeto aproxima artistas, provoca conversa e dá a uma equipe pequena uma vitrine para suas escolhas. A comunidade pode começar ali; a história autoral que ela vai contar depois é outra porta para abrir. [YouTube, animação independente e comunidades de fãs](https://blog.youtube/culture-and-trends/independent-animation-trends-report/); [YouTube, artistas e fanart](https://blog.youtube/creator-and-artist-stories/animation-tips/).
 
+**Na tela — o impulso dos fãs:** veja estas fanarts 3D de [*My Hero Academia*](https://www.youtube.com/watch?v=4Uw4iKO21g0), [*Jujutsu Kaisen*](https://www.youtube.com/watch?v=l5g-92sonlI) e [*Solo Leveling*](https://www.youtube.com/watch?v=wFU2hU7nE0k). Observe quais escolhas de atuação, câmera e acabamento fazem uma interpretação pessoal parecer uma cena de um mundo maior.
+
 E a inteligência artificial? Para quem cria sozinho ou com uma equipe pequena, ela pode **ampliar o que é possível experimentar com o tempo e os recursos disponíveis**. Dá para testar variações de enquadramento antes de construir uma cena, organizar referências, rascunhar caminhos para um storyboard e aliviar tarefas repetitivas. O tempo que volta pode ir para a atuação, o desenho, a montagem e as decisões que dão identidade à obra. Eu a vejo como **amplificador, não muleta**. O uso precisa ser **consciente e intencional**: escolher onde ela realmente ajuda, conferir o resultado, respeitar o trabalho e o consentimento de outros artistas e manter a decisão criativa nas mãos de quem assina a obra. Ferramenta nenhuma substitui a pergunta que faz alguém querer assistir aos próximos trinta segundos. [UNESCO, IA e cultura](https://www.unesco.org/en/articles/ai-and-culture); [Adobe, IA na pré-produção audiovisual](https://blog.adobe.com/en/publish/2026/01/30/sundance-dispatch-expanding-creative-expression-filmmaking-generative-ai).
 
 **Para experimentar:** escreva uma premissa de duas frases. Escolha uma única emoção e uma única regra visual. Monte um animatic de 30 segundos antes de construir um cenário completo. Mostre a cinco pessoas sem explicar nada e pergunte o que elas entenderam. O que ficou claro merece desenvolvimento; o que confundiu merece uma nova tentativa.
@@ -208,6 +216,8 @@ Qual é o seu “por que não?”
 # Notas de pesquisa e leitura
 
 Este é um manifesto de pesquisa e reflexão. Os cenários de Hogwarts e as histórias paralelas são hipóteses criativas, não planos anunciados. Custos publicados são estimativas, não contas auditadas. O gráfico aproxima obras de formatos, durações e épocas diferentes para fazer perguntas de linguagem; não mede qualidade, retorno financeiro ou a vantagem universal de uma técnica.
+
+Os vídeos indicados ao longo do texto são convites para observar linguagem visual. Trailers, cinemáticas e fanarts têm propósitos e escalas de produção diferentes; nenhum deles, sozinho, comprova uma vantagem de custo ou substitui a experiência da obra completa.
 
 Fontes consultadas e revisadas entre 20 de novembro e 2 de dezembro de 2026. Os links também aparecem junto aos trechos que sustentam:
 

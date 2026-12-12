@@ -56,6 +56,8 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .chapter-copy li::marker { color: var(--accent); font-weight: 700; }
 .chapter-copy p.exercise { margin: 35px 0 43px; padding: 18px 23px; border-left: 3px solid var(--accent); background: rgba(255,90,36,.055); color: var(--text); }
 .chapter-copy p.exercise strong { color: var(--accent); }
+.chapter-copy p.watchlist { margin: 28px 0 34px; padding: 20px 24px; border: 1px solid var(--border-strong); border-left: 3px solid var(--accent); border-radius: 0 12px 12px 0; background: var(--bg-soft); font-size: 1rem; line-height: 1.7; }
+.chapter-copy p.watchlist strong { display: block; margin-bottom: 5px; color: var(--accent); font-size: .83rem; letter-spacing: .04em; text-transform: uppercase; }
 #cap-7 .chapter-copy > p:has(> strong:first-child) { margin: 0 0 25px; padding: 0 0 25px; border-bottom: 1px solid var(--border-strong); }
 #cap-7 .chapter-copy > p:has(> strong:first-child) strong { color: var(--accent); }
 .chapter-copy > p:has(+ .essay-figure) { margin-bottom: 2em; }

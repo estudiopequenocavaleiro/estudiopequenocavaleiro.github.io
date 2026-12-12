@@ -32,6 +32,7 @@
         { title: 'MECHA', category: 'ALUNO · DANIEL GALEGO', video: 'images/Alunos/Videos/Mecha_Daniel_Galego.mp4', portrait: true, portfolio: 'https://www.instagram.com/dias.blend/' },
         { title: 'O DUELO DAS MÁSCARAS', category: 'ALUNO · HILDER LOPES', video: 'images/Alunos/Videos/O_Duelo_Das_Mascaras_Hilder_Lopes.mp4', portfolio: 'https://www.instagram.com/hildio_o/' },
         { title: 'O PARQUE ASSOMBRADO', category: 'ALUNO · FÁBIO GUGEL', video: 'images/Alunos/Videos/O_Parque_Assombrado_Fabio_Gugel.mp4', portfolio: 'https://www.instagram.com/fabio.gugel/' },
+        { title: 'EMPRÉSTIMO', category: 'ALUNO · ANDRÉ RAMOS', video: 'images/Alunos/Videos/Emprestimo_Andre_Ramos.mp4', portfolio: 'https://www.artstation.com/artwork/RqDORO' },
         { title: 'EVENTO 2025', category: 'AULAS E EVENTOS', image: 'images/Eventos/Evento_2025.jpg' },
         { title: 'EVENTO 2026', category: 'AULAS E EVENTOS', image: 'images/Eventos/Evento_2026_1.jpg' },
         { title: 'EVENTO 2026', category: 'AULAS E EVENTOS', image: 'images/Eventos/Evento_2026_3.jpg' },

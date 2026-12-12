@@ -53,6 +53,7 @@ function renderMarkdown(s) {
   s=s.replace(/!\[([^\]]+)\]\(figuras\/([^\)]+)\)\n\n([^\n]+)/g,(_,alt,name,caption)=>figure(name,caption,alt));
   let html=marked.parse(s,{gfm:true});
   html=html.replace(/<p><strong>Para experimentar:<\/strong>/g,'<p class="exercise"><strong>Para experimentar:</strong>');
+  html=html.replace(/<p><strong>Na tela — ([^<]+):<\/strong>/g,'<p class="watchlist"><strong>Na tela — $1:</strong>');
   html=html.replace(/<table>/g,'<p class="table-hint">Deslize para comparar todas as colunas →</p><div class="table-scroll" role="region" aria-label="Tabela comparativa" tabindex="0"><table>').replace(/<\/table>/g,'</table></div>');
   html=html.replace(/<a href="(https?:[^"]+)"/g,'<a href="$1" target="_blank" rel="noopener noreferrer"');
   return html;
