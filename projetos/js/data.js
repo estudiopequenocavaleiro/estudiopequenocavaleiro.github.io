@@ -79,10 +79,14 @@ const worksByTheme = [
             'Planejamos a navegação a partir do que o visitante precisa encontrar e fazer. O visual e a implementação acompanham a identidade e o conteúdo do projeto.',
             'Podemos criar páginas de apresentação, portfólios e experiências interativas para navegador.'
         ]),
-        service('Ferramentas digitais', 'Pequenas aplicações que simplificam decisões e tarefas.', [
-            'Uma ferramenta útil começa por uma dificuldade real. Transformamos informações e etapas de trabalho em uma interface clara, que possa ser testada e melhorada.',
-            'O guia de montagem de PC do estúdio é um exemplo de ferramenta voltada a apoiar quem está começando.'
-        ], ['Guia de montagem de PC', 'Projeto 002']),
+        service('Ferramentas digitais', 'Aplicações criadas para tornar apresentações e decisões técnicas mais claras.', [
+            'O Contracena nasceu das aulas e demonstrações do estúdio. Ele permite organizar programas, monitores e imagens em cenas e escolher o que o público vê enquanto você continua trabalhando no seu ambiente. A janela de apresentação pode ir para outra tela ou ser compartilhada em uma aula online.',
+            'Durante a apresentação, você pode destacar o cursor, desenhar, usar um foco de luz e congelar ou ocultar a imagem. O aplicativo está disponível para Windows, com instalador e versão portátil no GitHub.',
+            'Para quem está planejando um computador, o Laboratório do PC ajuda a comparar peças, revisar a montagem e gerar uma lista de compras em PDF. Você também o encontra em Recursos, com o Sábio da Floresta.'
+        ], [
+            { name: 'Contracena', description: 'Apresente aulas e demonstrações com cenas, destaques e controle do que o público vê.', action: 'Baixar no GitHub', href: 'https://github.com/estudiopequenocavaleiro/contracena/releases' },
+            { name: 'Laboratório do PC', description: 'Monte uma configuração, confira as escolhas e gere sua lista de compras.', action: 'Abrir ferramenta', href: '../recursos/ferramentas/laboratorio-do-pc/index.html' }
+        ]),
         service('Projetos maker', 'Protótipos que combinam software, eletrônica e objetos físicos.', [
             'Projetos maker permitem testar relações entre o mundo digital e o físico. Podemos estudar uma interação, montar um protótipo e observar como as pessoas o utilizam.',
             'O formato pode ser uma instalação, ferramenta, demonstração ou experiência de aprendizagem.'

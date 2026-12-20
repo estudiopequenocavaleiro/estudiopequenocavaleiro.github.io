@@ -96,13 +96,16 @@ function openDetails() {
         return element;
     }));
     const relatedSection = dialog.querySelector('.project-dialog__related');
-    const hasWorkshopLinks = work.related.some(item => typeof item === 'object' && item.href);
-    relatedSection.querySelector('h3').textContent = hasWorkshopLinks ? 'Explore os workshops' : 'Projetos relacionados';
-    relatedSection.querySelector('p').textContent = hasWorkshopLinks
-        ? 'Conheça o programa de cada oficina e escolha o tema que faz sentido para o seu grupo.'
-        : 'Uma seleção para conhecer aplicações deste serviço. Os projetos detalhados serão adicionados aos poucos.';
+    const hasLinks = work.related.some(item => typeof item === 'object' && item.href);
+    const isDigitalTools = work.title === 'Ferramentas digitais';
+    relatedSection.querySelector('h3').textContent = isDigitalTools ? 'Conheça as ferramentas' : hasLinks ? 'Explore os workshops' : 'Projetos relacionados';
+    relatedSection.querySelector('p').textContent = isDigitalTools
+        ? 'Experimente o Laboratório do PC no navegador ou baixe o Contracena no GitHub.'
+        : hasLinks
+            ? 'Conheça o programa de cada oficina e escolha o tema que faz sentido para o seu grupo.'
+            : 'Uma seleção para conhecer aplicações deste serviço. Os projetos detalhados serão adicionados aos poucos.';
     const relatedGrid = document.getElementById('project-dialog-related-grid');
-    relatedGrid.classList.toggle('project-dialog__related-grid--links', hasWorkshopLinks);
+    relatedGrid.classList.toggle('project-dialog__related-grid--links', hasLinks);
     relatedGrid.replaceChildren(...work.related.map(item => {
         const linked = typeof item === 'object' && item.href;
         const card = document.createElement(linked ? 'a' : 'article');
@@ -111,16 +114,30 @@ function openDetails() {
             card.href = item.href;
             card.target = '_blank';
             card.rel = 'noopener noreferrer';
-            card.setAttribute('aria-label', `Conhecer workshop de ${item.name} (abre em nova aba)`);
+            card.setAttribute('aria-label', `${item.action || `Conhecer ${item.name}`}: ${item.name} (abre em nova aba)`);
         }
         const title = document.createElement('h4');
         title.textContent = linked ? item.name : item;
         if (linked) {
+            const content = document.createElement('div');
+            content.className = 'project-dialog__related-content';
+            content.append(title);
+            if (item.description) {
+                const description = document.createElement('p');
+                description.textContent = item.description;
+                content.append(description);
+            }
+            if (item.action) {
+                const action = document.createElement('span');
+                action.className = 'project-dialog__related-action';
+                action.textContent = item.action;
+                content.append(action);
+            }
             const arrow = document.createElement('span');
             arrow.className = 'project-dialog__related-arrow';
             arrow.textContent = '↗';
             arrow.setAttribute('aria-hidden', 'true');
-            card.append(title, arrow);
+            card.append(content, arrow);
         } else {
             const image = document.createElement('div');
             image.className = 'project-dialog__related-image';

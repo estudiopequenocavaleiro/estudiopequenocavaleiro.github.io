@@ -414,6 +414,9 @@ a {
 .project-dialog__related-card--link:hover { border-color: var(--vitrine-primary); transform: translateY(-3px); }
 .project-dialog__related-card--link:focus-visible { outline: 2px solid var(--vitrine-primary); outline-offset: 3px; }
 .project-dialog__related-card--link h4 { margin: 0; }
+.project-dialog__related-content { min-width: 0; }
+.project-dialog__related-content p { margin: 8px 0 0; color: var(--vitrine-text-muted); font-size: 13px; line-height: 1.55; }
+.project-dialog__related-action { display: inline-block; margin-top: 14px; color: var(--vitrine-primary); font-size: 12px; font-weight: 700; }
 .project-dialog__related-arrow { color: var(--vitrine-primary); font-size: 22px; line-height: 1; }
 
 /* ============================================
