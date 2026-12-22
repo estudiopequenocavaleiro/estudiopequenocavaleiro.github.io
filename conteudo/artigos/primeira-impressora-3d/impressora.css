@@ -23,5 +23,22 @@
 .material-table th, .material-table td { padding: 15px 22px; border-top: 1px solid var(--border); text-align: left; vertical-align: top; }
 .material-table thead { color: var(--text-dim); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; }
 .material-table tbody th { color: var(--accent); white-space: nowrap; }
+.printer-recommendations { max-width: 1180px; margin: 72px auto 52px; padding: clamp(24px, 4vw, 42px); border: 1px solid var(--border-strong); border-radius: 18px; background: var(--bg-soft); }
+.printer-recommendations__eyebrow { color: var(--accent); font-size: 11px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
+.printer-article .printer-recommendations h2 { margin: 12px 0 18px; font-size: clamp(25px, 3vw, 34px); }
+.printer-recommendations__intro > p { max-width: 860px; margin: 0 0 18px; color: var(--text-muted); font-size: 16px; line-height: 1.7; }
+.printer-recommendations__intro .printer-recommendations__disclosure { margin-bottom: 0; padding-left: 16px; border-left: 3px solid var(--accent); color: var(--text); }
+.printer-recommendations__groups { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(22px, 4vw, 50px); margin-top: 34px; }
+.printer-article .printer-recommendations__group h3 { margin: 0 0 12px; font-family: var(--font-body); font-size: 17px; }
+.printer-recommendations__group ul { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--border-strong); }
+.printer-recommendations__group li { border-bottom: 1px solid var(--border); }
+.printer-article .printer-recommendations__group a { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; padding: 16px 0; color: var(--text); text-decoration: none; }
+.printer-recommendations__item { display: grid; gap: 5px; min-width: 0; flex: 1 1 210px; }
+.printer-recommendations__item strong { font-size: 15px; line-height: 1.4; }
+.printer-recommendations__item small { color: var(--text-muted); font-size: 13px; line-height: 1.5; }
+.printer-recommendations__action { color: var(--accent); font-size: 13px; font-weight: 700; white-space: nowrap; }
+.printer-recommendations__group a:hover .printer-recommendations__item strong { text-decoration: underline; text-underline-offset: 4px; }
+.printer-recommendations__group a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 @media (max-width: 700px) { .choice-map__steps { grid-template-columns: repeat(2, minmax(0, 1fr)); } .choice-map__steps li { min-height: 120px; padding: 16px; } }
+@media (max-width: 700px) { .printer-recommendations__groups { grid-template-columns: 1fr; } }
 @media (max-width: 430px) { .choice-map__steps { grid-template-columns: 1fr; } .choice-map__steps li { min-height: 0; } }
