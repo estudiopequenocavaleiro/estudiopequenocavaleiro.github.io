@@ -213,6 +213,8 @@ O futuro não aparece pronto no próximo lançamento de software. Ele se forma q
 
 Qual é o seu “por que não?”
 
+**A conversa continua:** [deixe sua ideia ou contraponto neste post do Instagram](https://www.instagram.com/p/DhLgk3nkXZQ/). Que história você gostaria de ver em outra linguagem? O que ela ganharia com essa escolha? Quero ler o que você imaginou.
+
 # Notas de pesquisa e leitura
 
 Este é um manifesto de pesquisa e reflexão. Os cenários de Hogwarts e as histórias paralelas são hipóteses criativas, não planos anunciados. Custos publicados são estimativas, não contas auditadas. O gráfico aproxima obras de formatos, durações e épocas diferentes para fazer perguntas de linguagem; não mede qualidade, retorno financeiro ou a vantagem universal de uma técnica.

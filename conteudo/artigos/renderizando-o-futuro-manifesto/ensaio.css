@@ -120,7 +120,6 @@ a:focus-visible, summary:focus-visible { outline: 2px solid var(--accent); outli
 .image-slot--item-4 img { object-position: center 18%; }
 .image-slot--item-6 img { object-position: center 18%; }
 .essay-next { margin: 15px 0 75px; padding: 32px 0; border-top: 1px solid var(--border-strong); border-bottom: 1px solid var(--border-strong); }
-.essay-next p { margin: 0 0 17px; color: var(--text); font-size: 1.25rem; font-weight: 700; }
 .essay-next > div { display: flex; flex-wrap: wrap; gap: 12px; }
 .essay-next a { display: inline-block; padding: 11px 16px; border: 1px solid var(--border-strong); border-radius: 7px; color: var(--text); font-size: .86rem; text-decoration: none; }
 .essay-next a:hover { border-color: var(--accent); color: var(--accent); }

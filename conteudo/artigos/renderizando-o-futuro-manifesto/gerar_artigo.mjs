@@ -122,7 +122,7 @@ const html=`<!DOCTYPE html>
           <details class="mobile-toc"><summary>Explorar os ${chapters.length} capítulos</summary><ol class="essay-toc">${toc}</ol></details>
           <section class="essay-intro" aria-label="Introdução">${renderMarkdown(intro)}</section>
           ${sectionHtml}
-          <section class="essay-next" aria-label="Continue a explorar"><p>Qual é o seu “por que não?”</p><div><a href="../../../aprender/index.html">Explore os cursos</a><a href="../../../recursos/index.html">Veja os recursos do estúdio</a></div></section>
+          <section class="essay-next" aria-label="Continue a explorar"><div><a href="../../../aprender/index.html">Explore os cursos</a><a href="../../../recursos/index.html">Veja os recursos do estúdio</a></div></section>
           <section class="essay-sources" id="fontes" aria-labelledby="sources-title"><h2 id="sources-title">Notas de pesquisa e fontes</h2><details><summary>Consultar as fontes usadas neste ensaio</summary>${sourcesHtml}</details></section>
         </div>
       </div>
