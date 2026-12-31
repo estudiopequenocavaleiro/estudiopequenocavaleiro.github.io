@@ -77,9 +77,9 @@
                 <aside class="map-guide" aria-label="Lugar e subcategorias selecionados">
                     <div class="map-guide__details">
                         <div class="map-guide__place">
-                            <p class="eyebrow" id="resource-kicker">Lugar selecionado · 5 tipos de recurso</p>
+                            <p class="eyebrow" id="resource-kicker">Lugar selecionado · 6 tipos de recurso</p>
                             <h2 id="resource-title" aria-live="polite">Forja</h2>
-                            <p id="resource-description">Produções do estúdio para abrir, adaptar e usar nos seus próprios projetos.</p>
+                            <p id="resource-description">Produções do estúdio e ferramentas indicadas para criar, adaptar e experimentar.</p>
                         </div>
                         <section class="filter-panel" aria-labelledby="filter-title">
                             <p class="eyebrow">Subcategorias</p>
@@ -111,6 +111,27 @@
             </div>
         </section>
     </main>
+
+    <dialog class="series-dialog" id="series-dialog" aria-labelledby="series-dialog-title">
+        <button class="series-dialog__close" id="series-dialog-close" type="button" aria-label="Fechar detalhes">×</button>
+        <div class="series-dialog__scroll">
+            <div class="series-dialog__body">
+                <p class="eyebrow" id="series-dialog-category"></p>
+                <h2 id="series-dialog-title"></h2>
+                <p class="series-dialog__lead" id="series-dialog-lead"></p>
+                <details class="series-dialog__rating">
+                    <summary><span><small id="series-dialog-rating-label">Avaliação geral do estúdio · exemplo</small><strong><span class="series-dialog__stars" id="series-dialog-stars" aria-hidden="true">★★★★★</span> <span id="series-dialog-score"></span></strong></span><span>Ver critérios ⌄</span></summary>
+                    <div class="series-dialog__detail"><p id="series-dialog-rating-note">Notas ilustrativas para testar o formato. O estúdio definirá as avaliações finais.</p><ul id="series-dialog-criteria"></ul></div>
+                </details>
+                <section class="series-dialog__study" aria-labelledby="series-study-title"><h3 id="series-study-title">O que observar e estudar</h3><ul id="series-dialog-study"></ul><p><strong>Exercício</strong> <span id="series-dialog-exercise"></span></p></section>
+                <div class="series-dialog__media" hidden>
+                    <img id="series-dialog-image" alt="" loading="lazy" hidden>
+                    <div></div>
+                </div>
+                <p class="series-dialog__note">Confira a classificação indicativa antes de escolher episódios para os alunos.</p>
+            </div>
+        </div>
+    </dialog>
 
     <footer class="footer" id="sobre">
     <div class="footer__container">
